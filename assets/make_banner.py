@@ -100,7 +100,7 @@ regular = Face(FONTS + "PublicSans-Regular.otf")
 line1 = on_quad(medium, "Why don't you tell me", 50, (320, 272), (640, 238), (960, 274), tracking=-0.6)
 line2 = on_quad(medium, "about YOURself?", 50, (380, 332), (670, 298), (980, 336), tracking=-0.6)
 lab_l = straight(regular, "SEUNGJI NATALIE LYOO", 12.5, 40, 42, tracking=1.6)
-lab_r = straight(regular, "BACKEND · FORWARD DEPLOYED", 12.5, W - 40, 42, tracking=1.6, anchor="end")
+lab_r = straight(regular, "PO · PRODUCT DATA · COMMERCE", 12.5, W - 40, 42, tracking=1.6, anchor="end")
 lab_bl = straight(regular, "JAVA · SPRING · AWS", 12.5, 40, H - 22, tracking=1.6)
 lab_br = straight(regular, "@LYOONAT", 12.5, W - 40, H - 22, tracking=1.6, anchor="end")
 

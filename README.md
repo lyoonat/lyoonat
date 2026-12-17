@@ -6,13 +6,12 @@
 
 ### S E U N G J I &nbsp; N A T A L I E &nbsp; L Y O O
 
-<sub><code>BACKEND</code> &nbsp;·&nbsp; <code>FORWARD DEPLOYED</code> &nbsp;·&nbsp; <code>EN / KO</code></sub>
+<sub><code>PO</code> &nbsp;·&nbsp; <code>PRODUCT DATA</code> &nbsp;·&nbsp; <code>COMMERCE</code></sub>
 
 <br>
 
-*Backend developer who came from fashion:*
-*design, online merchandising, overseas sales.*
-*Now building the systems behind the shelf.*
+**Product Owner with 4+ years in commerce operations,**
+**from five-channel online merchandising to B2B export sales.**
 
 <br>
 
@@ -28,8 +27,9 @@
 
 | | |
 | :-- | :-- |
-| `NOW` | Spring backend · Codeit Sprint, Backend 12th (2026.03 — 10) |
-| `BEFORE` | Overseas sales and online MD in fashion and beauty · 29CM, Musinsa, W Concept, EQL |
+| `FOCUS` | Product ownership for commerce · product data, requirements, MVP scope |
+| `TRAINING` | Spring backend bootcamp · Codeit Sprint 12th, 1,250 hours (2026.03 — 10) |
+| `BEFORE` | Overseas sales and online MD in fashion and beauty · 29CM, Musinsa, W Concept, EQL, own online store |
 | `STUDIED` | Technical Design, FIT · cum laude |
 | `SPEAKS` | English · Korean |
 
