@@ -43,13 +43,13 @@
 
 <sub>`JAVA` &nbsp;·&nbsp; `SPRING BOOT` &nbsp;·&nbsp; `ELASTICSEARCH` &nbsp;·&nbsp; `TEAM OF 5` &nbsp;·&nbsp; [`OTBOO.XYZ ↗`](https://otboo.xyz)</sub>
 
-Picks today's outfit from **your own wardrobe**, based on the live weather.
+A weather-based outfit recommender that picks from the clothes you already own. I worked on the problem definition, the MVP scope and the outfit data standards, and built part of the backend.
 
-My part:
+Wardrobe-only picks start repeating when someone has added only a few clothes, so I extended the recommendations to Pinterest outfits for the same weather.
 
-- **Feed** — posts, comments, likes and follows APIs
-- **Search** — moved feed search from MySQL ngram full-text to Elasticsearch with the `nori` Korean analyzer, with a dashboard comparing their latency
-- **Outfit references** — the whole Pinterest pipeline: the tag vocabulary, review states (`TAGGED` / `MALFORMED` / `UNTAGGED`), the sync batch, the API and the modal
+- Feed APIs for posts, comments, likes and follows.
+- Feed search, moved from MySQL ngram full-text search to Elasticsearch with the `nori` Korean analyzer. A dashboard compares the latency of the two.
+- The Pinterest outfit references end to end: the tag vocabulary, the review states (`TAGGED`, `MALFORMED`, `UNTAGGED`), the sync batch, the API and the modal.
 
 <br>
 
